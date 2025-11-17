@@ -7,6 +7,7 @@
 - **Контакты** (contacts.html) 
 - **Каталог** (catalog.html)
 - **Партнерам** (partners.html)
+- **О нас**
 
 ## 👤 Автор
 Alik
